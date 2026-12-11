@@ -171,20 +171,19 @@ body {
     align-items: center;
     gap: 2px;
     color: #F5C518;
-    font-size: 12px;
+    flex-shrink: 0;
     line-height: 1;
 }
 
 .etoiles_card svg {
     display: block;
     flex-shrink: 0;
-    width: 12px;
-    height: 12px;
+    width: 24px;
+    height: 24px;
 }
 
 .etoiles_card .fa-regular,
 .etoiles_card svg[fill="none"] {
-    color: #FFC7004D;
     color: #FFC7004D;
     fill: currentColor;
 }
